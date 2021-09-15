@@ -11,7 +11,9 @@ https://github.com/yangrtc/yangwebrtc/releases/tag/2.0-runtime
 
 ### 服务器部署
 
-可使用ide如eclipse等编译YangMeetingServer，建立mysql数据库yangav,字符集utf-8,从文件yangvd.sql导入数据
+使用Qt编译YangMeetingServer，将其.pro文件中HOME_BASE=..\更改为当前目录   
+  
+建立mysql数据库yangav,字符集utf-8,从文件yangvd.sql导入数据
 
 数据库参数配置在目录里的yang_config.ini文件中。
 
