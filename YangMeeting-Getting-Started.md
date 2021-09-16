@@ -42,6 +42,7 @@ windows:bin/app_win_debug bin/lib_win_debug
 #### release目录  
 linux:bin/app_release bin/lib_release  
 windows:bin/app_win_release bin/lib_win_release  
+  
 编译后生成可执行文件YangMeeting2或YangMeeting2.exe 放入下载的运行环境，修改配置文件yang_config.ini  
 rtcServerIP=10.42.0.1  
 httpServerIP=10.42.0.1  
